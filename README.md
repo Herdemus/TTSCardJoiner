@@ -80,9 +80,10 @@ This initially started out with a Powershell script (using ImageMagick) and abou
 But I forced myself to rework this into Python after a crashcourse of pillow + tkinterdnd2. 
 
 ## AI Usage 
-1 / Language : English is not my native language so AI was used to add descriptive text 
-2 / Concept : my initial design for the editor of the saved object took too much space, AI proposed a scroll wheel design (and I added the addition/substraction at the bottom)
-3 / Bugfixing : started out programming with py 2 years ago, let's face it : AI is faster at finding bugs
+
+1 / Language : English is not my native language so AI was used to add descriptive text.
+2 / Concept : my initial design for the editor of the saved object took too much space, AI proposed a scroll wheel design (and I added the addition/substraction at the bottom).
+3 / Bugfixing : started out programming with py 2 years ago, let's face it : AI is faster at finding bugs.
 
 ## Disclaimer
 
