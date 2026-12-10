@@ -74,6 +74,16 @@ A sheet image needs at least 2 columns and 2 rows. A Saved Object can use a sing
 
 Double-click a tab for the sheet settings; middle-click it to close.
 
+## History
+
+This initially started out with a Powershell script (using ImageMagick) and about a year ago, converted the functionality in a rudimentary C# app. 
+But I forced myself to rework this into Python after a crashcourse of pillow + tkinterdnd2. 
+
+## AI Usage 
+1 / Language : English is not my native language so AI was used to add descriptive text 
+2 / Concept : my initial design for the editor of the saved object took too much space, AI proposed a scroll wheel design (and I added the addition/substraction at the bottom)
+3 / Bugfixing : started out programming with py 2 years ago, let's face it : AI is faster at finding bugs
+
 ## Disclaimer
 
 This is an unofficial fan-made tool, not affiliated with the makers of Tabletop Simulator.
