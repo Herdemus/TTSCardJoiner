@@ -17,6 +17,7 @@ Drop in your cards, arrange them on a sheet, and export the sheet image or a rea
 
 ## Screenshots
 ![TTS Card Joiner main window](TTSCardJoiner_main.png)
+
 ![TTS Card Joiner edit your saved deck](TTSCardJoiner_editor.png)
 
 ## Requirements
