@@ -16,8 +16,8 @@ Drop in your cards, arrange them on a sheet, and export the sheet image or a rea
 - Save and reopen your work as a project file (`.tcjproj`)
 
 ## Screenshots
-![TTS Card Joiner main window](Herdemus_TTSCardJoiner_ Windows tool that turns separate card images into Tablet.png)
-![TTS Card Joiner edit your saved deck](HerdemusDeck contents - copies.png)
+![TTS Card Joiner main window](TTSCardJoiner_main.png)
+![TTS Card Joiner edit your saved deck](TTSCardJoiner_editor.png)
 
 ## Requirements
 
